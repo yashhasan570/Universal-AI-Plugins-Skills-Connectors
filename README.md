@@ -168,7 +168,7 @@ A curated list of 251 free and open-source AI agent plugins, skills, MCP servers
 - [OpenCLI](https://github.com/jackwener/OpenCLI) - Turns any website into a CLI for your agent. (License: Apache-2.0)
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) - Read and search Twitter, Reddit and more for agents. (License: MIT)
 - [Video Use](https://github.com/browser-use/video-use) - Agents that understand and operate on video. (License: MIT)
-- [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) - Cloud browser control for LLMs. (License: Apache-2.0)
+- [Stagehand](https://github.com/browserbase/stagehand) - Browser automation SDK and hosted MCP for LLM agents. (License: MIT)
 - [Stagehand](https://github.com/browserbase/stagehand) - AI browser automation framework on Playwright. (License: MIT)
 
 ## 🤖 Agent Frameworks & Harnesses
