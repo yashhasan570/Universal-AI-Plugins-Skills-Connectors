@@ -71,7 +71,7 @@ A curated list of 251 free and open-source AI agent plugins, skills, MCP servers
 - [12-Factor Agents](https://github.com/humanlayer/12-factor-agents) - Production patterns for building reliable agents. (License: Apache-2.0)
 - [Loop Engineering](https://github.com/cobusgreyling/loop-engineering) - Practical patterns for agent loop engineering. (License: MIT)
 - [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) - Self-running agent loop skill. (License: MIT)
-- [Claude Code Workflow](https://github.com/catlog22/Claude-Code-Workflow) - Structured workflow for Claude Code. (License: MIT)
+- [Claude Code Workflow](https://github.com/catlog22/Claude-Code-Workflow) - Structured workflow for Claude Code. (License: MIT; upstream archived)
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Plugin manager that extends Claude Code. (License: MIT)
 
 ## 🔌 MCP Servers
