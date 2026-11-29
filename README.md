@@ -85,7 +85,7 @@ A curated list of 251 free and open-source AI agent plugins, skills, MCP servers
 - [Notion MCP](https://github.com/makenotion/notion-mcp-server) - Official Notion MCP server. (License: MIT)
 - [Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare) - Manage Cloudflare accounts, DNS and workers. (License: Apache-2.0)
 - [Excel MCP](https://github.com/haris-musa/excel-mcp-server) - Let agents create and edit Excel files. (License: MIT)
-- [Word MCP](https://github.com/GongRzhe/Office-Word-MCP-Server) - Create and manipulate Word documents. (License: MIT)
+- [Word MCP](https://github.com/GongRzhe/Office-Word-MCP-Server) - Create and manipulate Word documents. (License: MIT; upstream archived)
 - [arXiv MCP](https://github.com/blazickjp/arxiv-mcp-server) - Search and read arXiv papers. (License: Apache-2.0)
 - [Exa MCP](https://github.com/exa-labs/exa-mcp-server) - Web search and crawling for agents. (License: MIT)
 - [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) - Scrape, search and extract web pages. (License: MIT)
