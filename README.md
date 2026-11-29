@@ -283,7 +283,7 @@ A curated list of 251 free and open-source AI agent plugins, skills, MCP servers
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - Free AI gateway with one endpoint, 375 providers. (License: MIT)
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Fast AI gateway with guardrails. (License: MIT)
 - [Langfuse](https://github.com/langfuse/langfuse) - Agent observability: traces, evals and prompt management. (License: MIT)
-- [TensorZero](https://github.com/tensorzero/tensorzero) - LLMOps that unifies gateway, observability and evals. (License: Apache-2.0)
+- [TensorZero](https://github.com/tensorzero/tensorzero) - LLMOps that unifies gateway, observability and evals. (License: Apache-2.0; upstream shut down June 2026)
 - [Codeburn](https://github.com/getagentseal/codeburn) - Track AI coding token usage and cost across 37 tools. (License: MIT)
 - [AnySearch MCP](https://github.com/anysearch-ai/anysearch-mcp-server) - Unified real-time web search MCP server. (License: Apache-2.0)
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM inference and serving. (License: Apache-2.0)
