@@ -1,13 +1,13 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 252 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 253 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
 - [🔌 MCP Servers](#mcp-servers) (80)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (56)
-- [🧠 Memory & Context](#memory--context) (13)
+- [🧠 Memory & Context](#memory--context) (14)
 - [📚 RAG & Knowledge](#rag--knowledge) (7)
 - [🎙 Voice & Speech](#voice--speech) (5)
 - [🧰 Integration Platforms](#integration-platforms) (5)
@@ -246,6 +246,7 @@ A curated list of 252 free and open-source AI agent plugins, skills, MCP servers
 - [MemOS](https://github.com/MemTensor/MemOS) - Memory operating system for LLMs. (License: Apache-2.0)
 - [Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Builds knowledge graphs automatically for agents. (License: Apache-2.0)
 - [KAG](https://github.com/OpenSPG/KAG) - Knowledge-augmented generation framework. (License: Apache-2.0)
+- [Graphiti](https://github.com/getzep/graphiti) - Real-time knowledge graphs that give agents time-aware memory. (License: Apache-2.0)
 
 ## 📚 RAG & Knowledge
 
