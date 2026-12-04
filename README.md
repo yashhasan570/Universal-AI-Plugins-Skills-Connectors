@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 256 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 257 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
@@ -11,7 +11,7 @@ A curated list of 256 free and open-source AI agent plugins, skills, MCP servers
 - [📚 RAG & Knowledge](#rag--knowledge) (8)
 - [🎙 Voice & Speech](#voice--speech) (5)
 - [🧰 Integration Platforms](#integration-platforms) (5)
-- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (16)
+- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (17)
 
 ## 🧩 Agent Skills
 
@@ -295,6 +295,7 @@ A curated list of 256 free and open-source AI agent plugins, skills, MCP servers
 - [EvalScope](https://github.com/modelscope/evalscope) - Comprehensive LLM evaluation toolkit. (License: Apache-2.0)
 - [Cactus](https://github.com/cactus-compute/cactus) - Run LLMs on-device on phones and single-board computers. (License: Apache-2.0)
 - [Chat2DB](https://github.com/OtterMind/Chat2DB) - AI-powered database client and SQL assistant. (License: Apache-2.0)
+- [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability: monitor, evaluate and log model calls. (License: Apache-2.0)
 
 ## Contributing
 
