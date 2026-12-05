@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 261 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 262 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
@@ -8,7 +8,7 @@ A curated list of 261 free and open-source AI agent plugins, skills, MCP servers
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (59)
 - [🧠 Memory & Context](#memory--context) (16)
-- [📚 RAG & Knowledge](#rag--knowledge) (8)
+- [📚 RAG & Knowledge](#rag--knowledge) (9)
 - [🎙 Voice & Speech](#voice--speech) (5)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (18)
@@ -263,6 +263,7 @@ A curated list of 261 free and open-source AI agent plugins, skills, MCP servers
 - [Quivr](https://github.com/The-Vibe-Company/quivr) - Your second brain, RAG over all your files. (License: MIT)
 - [Pathway](https://github.com/pathwaycom/pathway) - Streaming ETL and real-time pipelines for AI. (License: Apache-2.0)
 - [MarkItDown](https://github.com/microsoft/markitdown) - Converts files and office documents to Markdown for agent ingestion. (License: MIT)
+- [Docling](https://github.com/docling-project/docling) - Parses PDFs, DOCX and slides into clean data for AI pipelines. (License: MIT)
 
 ## 🎙 Voice & Speech
 
