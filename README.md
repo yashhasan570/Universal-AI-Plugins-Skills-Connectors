@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 259 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 260 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
 - [🔌 MCP Servers](#mcp-servers) (80)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (57)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (58)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (8)
 - [🎙 Voice & Speech](#voice--speech) (5)
@@ -231,6 +231,7 @@ A curated list of 259 free and open-source AI agent plugins, skills, MCP servers
 - [Research in Sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - Overnight autonomous research agent. (License: MIT)
 - [Omnigent](https://github.com/omnigent-ai/omnigent) - Universal agent runtime. (License: Apache-2.0)
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - An open-source AI agent that brings Gemini into the terminal. (License: Apache-2.0)
+- [DSPy](https://github.com/stanfordnlp/dspy) - A framework for programming language-model pipelines instead of hand-tuning prompts. (License: MIT)
 
 ## 🧠 Memory & Context
 
