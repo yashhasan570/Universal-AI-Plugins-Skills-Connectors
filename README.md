@@ -272,6 +272,10 @@ A curated list of 262 free and open-source AI agent plugins, skills, MCP servers
 - [TEN Framework](https://github.com/TEN-framework/ten-framework) - Conversational voice AI framework. (License: Apache-2.0)
 - [Speech to Speech](https://github.com/huggingface/speech-to-speech) - Modular local speech-to-speech pipeline. (License: Apache-2.0)
 - [Moonshine](https://github.com/moonshine-ai/moonshine) - Fast on-device speech recognition. (License: MIT)
+- [Whisper](https://github.com/openai/whisper) - OpenAI's robust speech recognition model, runs locally. (License: MIT)
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Whisper transcription 4x faster with CTranslate2. (License: MIT)
+- [Chatterbox](https://github.com/resemble-ai/chatterbox) - Open-source text-to-speech with built-in emotion exaggeration control. (License: MIT)
+- [F5-TTS](https://github.com/SWivid/F5-TTS) - Fast diffusion text-to-speech with voice cloning. (License: MIT)
 
 ## 🧰 Integration Platforms
 
@@ -301,6 +305,8 @@ A curated list of 262 free and open-source AI agent plugins, skills, MCP servers
 - [Chat2DB](https://github.com/OtterMind/Chat2DB) - AI-powered database client and SQL assistant. (License: Apache-2.0)
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability: monitor, evaluate and log model calls. (License: Apache-2.0)
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Interactive testing and debugging UI for MCP servers. (License: Apache-2.0)
+- [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation for LLM apps and frameworks. (License: Apache-2.0)
+- [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability: traces, evals and experiments for LLM apps. (License: Elastic-2.0)
 
 ## Contributing
 
