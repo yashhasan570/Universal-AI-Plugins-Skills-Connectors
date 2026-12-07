@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 262 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 269 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
@@ -9,9 +9,9 @@ A curated list of 262 free and open-source AI agent plugins, skills, MCP servers
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (59)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (9)
-- [🎙 Voice & Speech](#voice--speech) (5)
+- [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
-- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (18)
+- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (21)
 
 ## 🧩 Agent Skills
 
@@ -307,6 +307,7 @@ A curated list of 262 free and open-source AI agent plugins, skills, MCP servers
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Interactive testing and debugging UI for MCP servers. (License: Apache-2.0)
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation for LLM apps and frameworks. (License: Apache-2.0)
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability: traces, evals and experiments for LLM apps. (License: Elastic-2.0)
+- [Opik](https://github.com/comet-ml/opik) - Debug, evaluate and monitor LLM apps and agents with full traces. (License: Apache-2.0)
 
 ## Contributing
 
