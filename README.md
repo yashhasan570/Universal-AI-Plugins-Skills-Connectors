@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 270 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 271 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (59)
@@ -11,7 +11,7 @@ A curated list of 270 free and open-source AI agent plugins, skills, MCP servers
 - [📚 RAG & Knowledge](#rag--knowledge) (9)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
-- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (22)
+- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (23)
 
 ## 🧩 Agent Skills
 
@@ -309,6 +309,7 @@ A curated list of 270 free and open-source AI agent plugins, skills, MCP servers
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability: traces, evals and experiments for LLM apps. (License: Elastic-2.0)
 - [Opik](https://github.com/comet-ml/opik) - Debug, evaluate and monitor LLM apps and agents with full traces. (License: Apache-2.0)
 - [DeepEval](https://github.com/confident-ai/deepeval) - An open-source evaluation framework for LLM outputs, like pytest for AI. (License: Apache-2.0)
+- [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native tracing, prompts and cost tracking for AI apps. (License: Apache-2.0)
 
 ## Contributing
 
