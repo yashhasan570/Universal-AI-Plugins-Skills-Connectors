@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 274 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 275 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (59)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (60)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (9)
 - [🎙 Voice & Speech](#voice--speech) (9)
@@ -235,6 +235,7 @@ A curated list of 274 free and open-source AI agent plugins, skills, MCP servers
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - An open-source AI agent that brings Gemini into the terminal. (License: Apache-2.0)
 - [DSPy](https://github.com/stanfordnlp/dspy) - A framework for programming language-model pipelines instead of hand-tuning prompts. (License: MIT)
 - [Instructor](https://github.com/567-labs/instructor) - Pulls validated, structured outputs out of language models. (License: MIT)
+- [Bee AI Framework](https://github.com/i-am-bee/beeai-framework) - IBM's production-ready framework for building AI agents in Python and TypeScript. (License: Apache-2.0)
 
 ## 🧠 Memory & Context
 
