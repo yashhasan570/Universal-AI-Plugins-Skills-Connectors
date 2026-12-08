@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 278 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 279 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -8,7 +8,7 @@ A curated list of 278 free and open-source AI agent plugins, skills, MCP servers
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (63)
 - [🧠 Memory & Context](#memory--context) (16)
-- [📚 RAG & Knowledge](#rag--knowledge) (9)
+- [📚 RAG & Knowledge](#rag--knowledge) (10)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (24)
@@ -270,6 +270,7 @@ A curated list of 278 free and open-source AI agent plugins, skills, MCP servers
 - [Pathway](https://github.com/pathwaycom/pathway) - Streaming ETL and real-time pipelines for AI. (License: Apache-2.0)
 - [MarkItDown](https://github.com/microsoft/markitdown) - Converts files and office documents to Markdown for agent ingestion. (License: MIT)
 - [Docling](https://github.com/docling-project/docling) - Parses PDFs, DOCX and slides into clean data for AI pipelines. (License: MIT)
+- [GraphRAG](https://github.com/microsoft/graphrag) - Microsoft's graph-based RAG engine that builds a knowledge graph from your data. (License: MIT)
 
 ## 🎙 Voice & Speech
 
