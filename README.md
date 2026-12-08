@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 277 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 278 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (62)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (63)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (9)
 - [🎙 Voice & Speech](#voice--speech) (9)
@@ -238,6 +238,7 @@ A curated list of 277 free and open-source AI agent plugins, skills, MCP servers
 - [Bee AI Framework](https://github.com/i-am-bee/beeai-framework) - IBM's production-ready framework for building AI agents in Python and TypeScript. (License: Apache-2.0)
 - [Griptape](https://github.com/griptape-ai/griptape) - A modular Python framework for AI agents and workflows with structured pipelines. (License: Apache-2.0)
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) - An open-source Rust coding agent for terminal, web and desktop. (License: MIT)
+- [MiMo Code](https://github.com/XiaomiMiMo/MiMo-Code) - Xiaomi's coding agent where models and agents co-evolve. (License: MIT)
 
 ## 🧠 Memory & Context
 
