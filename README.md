@@ -1,10 +1,10 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 273 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 274 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
-- [🔌 MCP Servers](#mcp-servers) (80)
+- [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (59)
 - [🧠 Memory & Context](#memory--context) (16)
@@ -158,6 +158,7 @@ A curated list of 273 free and open-source AI agent plugins, skills, MCP servers
 - [MCP Proxy](https://github.com/sparfenyuk/mcp-proxy) - Bridge stdio MCP servers over SSE. (License: MIT)
 - [MCP Remote](https://github.com/punkpeye/mcp-remote) - Connect local agents to remote MCP servers. (License: MIT)
 - [Paper Search MCP](https://github.com/openags/paper-search-mcp) - Search academic papers across sources. (License: MIT)
+- [Serena](https://github.com/oraios/serena) - A semantic code-retrieval and editing toolkit for coding agents over MCP. (License: GPL-3.0)
 
 ## 🌐 Browser & Web for Agents
 
