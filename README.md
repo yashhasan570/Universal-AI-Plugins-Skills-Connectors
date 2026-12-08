@@ -1,9 +1,9 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 272 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 273 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
-- [🧩 Agent Skills](#agent-skills) (59)
+- [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (80)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (59)
@@ -74,6 +74,7 @@ A curated list of 272 free and open-source AI agent plugins, skills, MCP servers
 - [Claude Code Workflow](https://github.com/catlog22/Claude-Code-Workflow) - Structured workflow for Claude Code. (License: MIT; upstream archived)
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Plugin manager that extends Claude Code. (License: MIT)
 - [Awesome Claude Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - 100+ specialized Claude Code subagents by domain. (License: MIT)
+- [Fabric](https://github.com/danielmiessler/fabric) - A crowdsourced library of 200+ AI prompt patterns you run from the terminal. (License: MIT)
 
 ## 🔌 MCP Servers
 
