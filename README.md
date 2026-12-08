@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 280 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 281 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -8,7 +8,7 @@ A curated list of 280 free and open-source AI agent plugins, skills, MCP servers
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (63)
 - [🧠 Memory & Context](#memory--context) (16)
-- [📚 RAG & Knowledge](#rag--knowledge) (11)
+- [📚 RAG & Knowledge](#rag--knowledge) (12)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (24)
@@ -272,6 +272,7 @@ A curated list of 280 free and open-source AI agent plugins, skills, MCP servers
 - [Docling](https://github.com/docling-project/docling) - Parses PDFs, DOCX and slides into clean data for AI pipelines. (License: MIT)
 - [GraphRAG](https://github.com/microsoft/graphrag) - Microsoft's graph-based RAG engine that builds a knowledge graph from your data. (License: MIT)
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search right inside PostgreSQL. (License: PostgreSQL)
+- [Unsloth](https://github.com/unslothai/unsloth) - Fine-tune and run LLMs and diffusion models 2x faster with far less memory. (License: Apache-2.0)
 
 ## 🎙 Voice & Speech
 
