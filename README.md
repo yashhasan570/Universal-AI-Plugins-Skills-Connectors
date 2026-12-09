@@ -173,6 +173,7 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [Video Use](https://github.com/browser-use/video-use) - Agents that understand and operate on video. (License: MIT)
 - [Stagehand](https://github.com/browserbase/stagehand) - Browser automation SDK and hosted MCP for LLM agents. (License: MIT)
 - [Stagehand](https://github.com/browserbase/stagehand) - AI browser automation framework on Playwright. (License: MIT)
+- [Skyvern](https://github.com/Skyvern-AI/skyvern) - Browser agents that automate workflows with computer vision and LLMs. (License: AGPL-3.0)
 
 ## 🤖 Agent Frameworks & Harnesses
 
@@ -273,6 +274,9 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [GraphRAG](https://github.com/microsoft/graphrag) - Microsoft's graph-based RAG engine that builds a knowledge graph from your data. (License: MIT)
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search right inside PostgreSQL. (License: PostgreSQL)
 - [Unsloth](https://github.com/unslothai/unsloth) - Fine-tune and run LLMs and diffusion models 2x faster with far less memory. (License: Apache-2.0)
+- [Haystack](https://github.com/deepset-ai/haystack) - Production-grade framework for building LLM and RAG pipelines. (License: Apache-2.0)
+- [Qdrant](https://github.com/qdrant/qdrant) - Fast, self-hostable vector database for semantic search. (License: Apache-2.0)
+- [Semantic Router](https://github.com/aurelio-labs/semantic-router) - Route prompts to the right agent or tool using embedding similarity. (License: MIT)
 
 ## 🎙 Voice & Speech
 
