@@ -240,6 +240,8 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [Griptape](https://github.com/griptape-ai/griptape) - A modular Python framework for AI agents and workflows with structured pipelines. (License: Apache-2.0)
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) - An open-source Rust coding agent for terminal, web and desktop. (License: MIT)
 - [MiMo Code](https://github.com/XiaomiMiMo/MiMo-Code) - Xiaomi's coding agent where models and agents co-evolve. (License: MIT)
+- [Cline](https://github.com/cline/cline) - An autonomous coding agent that works inside VS Code. (License: Apache-2.0)
+- [PydanticAI](https://github.com/pydantic/pydantic-ai) - A typed, Pydantic-native framework for building AI agents. (License: MIT)
 
 ## 🧠 Memory & Context
 
@@ -277,6 +279,9 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [Haystack](https://github.com/deepset-ai/haystack) - Production-grade framework for building LLM and RAG pipelines. (License: Apache-2.0)
 - [Qdrant](https://github.com/qdrant/qdrant) - Fast, self-hostable vector database for semantic search. (License: Apache-2.0)
 - [Semantic Router](https://github.com/aurelio-labs/semantic-router) - Route prompts to the right agent or tool using embedding similarity. (License: MIT)
+- [RAGFlow](https://github.com/infiniflow/ragflow) - A RAG engine with deep document understanding and citations. (License: Apache-2.0)
+- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - An all-in-one AI app for chatting with your documents. (License: MIT)
+- [Khoj](https://github.com/khoj-ai/khoj) - A personal AI copilot that searches and answers over your notes. (License: AGPL-3.0)
 
 ## 🎙 Voice & Speech
 
