@@ -242,6 +242,8 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [MiMo Code](https://github.com/XiaomiMiMo/MiMo-Code) - Xiaomi's coding agent where models and agents co-evolve. (License: MIT)
 - [Cline](https://github.com/cline/cline) - An autonomous coding agent that works inside VS Code. (License: Apache-2.0)
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) - A typed, Pydantic-native framework for building AI agents. (License: MIT)
+- [Ollama](https://github.com/ollama/ollama) - Run large language models locally with a simple CLI and API. (License: MIT)
+- [LocalAI](https://github.com/mudler/LocalAI) - A self-hosted, OpenAI-compatible API for local model inference. (License: MIT)
 
 ## 🧠 Memory & Context
 
