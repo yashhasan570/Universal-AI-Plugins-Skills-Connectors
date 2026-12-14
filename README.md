@@ -244,6 +244,8 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) - A typed, Pydantic-native framework for building AI agents. (License: MIT)
 - [Ollama](https://github.com/ollama/ollama) - Run large language models locally with a simple CLI and API. (License: MIT)
 - [LocalAI](https://github.com/mudler/LocalAI) - A self-hosted, OpenAI-compatible API for local model inference. (License: MIT)
+- [AG2](https://github.com/ag2ai/ag2) - The community continuation of AutoGen for multi-agent conversations. (License: Apache-2.0)
+- [Rasa](https://github.com/RasaHQ/rasa) - An open framework for building conversational AI assistants. (License: Apache-2.0)
 
 ## 🧠 Memory & Context
 
@@ -331,6 +333,7 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [DeepEval](https://github.com/confident-ai/deepeval) - An open-source evaluation framework for LLM outputs, like pytest for AI. (License: Apache-2.0)
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native tracing, prompts and cost tracking for AI apps. (License: Apache-2.0)
 - [LangWatch](https://github.com/langwatch/langwatch) - Open-source agent observability and evals for AI platform teams. (License: Apache-2.0)
+- [MLflow](https://github.com/mlflow/mlflow) - An open platform for tracking ML and LLM experiments. (License: Apache-2.0)
 
 ## Contributing
 
