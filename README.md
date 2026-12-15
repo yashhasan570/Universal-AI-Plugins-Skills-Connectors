@@ -246,6 +246,8 @@ A curated list of 281 free and open-source AI agent plugins, skills, MCP servers
 - [LocalAI](https://github.com/mudler/LocalAI) - A self-hosted, OpenAI-compatible API for local model inference. (License: MIT)
 - [AG2](https://github.com/ag2ai/ag2) - The community continuation of AutoGen for multi-agent conversations. (License: Apache-2.0)
 - [Rasa](https://github.com/RasaHQ/rasa) - An open framework for building conversational AI assistants. (License: Apache-2.0)
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for building AI agents in .NET, Python and Java. (License: MIT)
+- [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation that makes LLMs output valid JSON and schemas. (License: Apache-2.0)
 
 ## 🧠 Memory & Context
 
