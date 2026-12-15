@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 320 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 321 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (61)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (82)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (83)
 - [🧠 Memory & Context](#memory--context) (18)
 - [📚 RAG & Knowledge](#rag--knowledge) (22)
 - [🎙 Voice & Speech](#voice--speech) (12)
@@ -261,6 +261,7 @@ A curated list of 320 free and open-source AI agent plugins, skills, MCP servers
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Inference of LLMs on CPU, GPU and phones in pure C/C++. (License: MIT)
 - [BAML](https://github.com/BoundaryML/baml) - A DSL for building reliable, typed LLM functions. (License: Apache-2.0)
 - [Agent-S](https://github.com/simular-ai/Agent-S) - An open agent framework for computer-use automation. (License: Apache-2.0)
+- [UFO](https://github.com/microsoft/UFO) - A UI-focused agent that operates Windows apps for you. (License: MIT)
 
 ## 🧠 Memory & Context
 
