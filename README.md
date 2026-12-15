@@ -181,6 +181,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - A headless browser automation library for JavaScript. (License: Apache-2.0)
 - [Scrapy](https://github.com/scrapy/scrapy) - A fast, extensible web crawling and scraping framework. (License: BSD-3-Clause)
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive web scraping framework that survives page changes. (License: BSD-3-Clause)
+- [oh-my-pi](https://github.com/can1357/oh-my-pi) - Coding agent with the IDE wired in. (License: MIT)
 
 ## 🤖 Agent Frameworks & Harnesses
 
