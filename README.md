@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 317 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 318 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (61)
@@ -9,7 +9,7 @@ A curated list of 317 free and open-source AI agent plugins, skills, MCP servers
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (81)
 - [🧠 Memory & Context](#memory--context) (18)
 - [📚 RAG & Knowledge](#rag--knowledge) (22)
-- [🎙 Voice & Speech](#voice--speech) (10)
+- [🎙 Voice & Speech](#voice--speech) (11)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (26)
 
@@ -319,6 +319,7 @@ A curated list of 317 free and open-source AI agent plugins, skills, MCP servers
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - Open-source text-to-speech with built-in emotion exaggeration control. (License: MIT)
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Fast diffusion text-to-speech with voice cloning. (License: MIT)
 - [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - Voice-cloning text-to-speech from very little audio. (License: MIT)
+- [CosyVoice](https://github.com/funaudiollm/CosyVoice) - A multilingual text-to-speech model with voice cloning. (License: Apache-2.0)
 
 ## 🧰 Integration Platforms
 
