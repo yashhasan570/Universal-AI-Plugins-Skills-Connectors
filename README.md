@@ -274,6 +274,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [AGiXT](https://github.com/Josh-XT/AGiXT) - An extensible AI agent automation platform. (License: MIT)
 
 - [OpenViking](https://github.com/volcengine/OpenViking) - Self-evolving context database unifying agent memory and knowledge. (License: AGPL-3.0)
+- [Nanobot](https://github.com/HKUDS/nanobot) - Your lightweight open-source personal agent. (License: MIT)
 ## 🧠 Memory & Context
 
 - [Memvid](https://github.com/memvid/memvid) - Packs agent memory into video files for fast retrieval. (License: Apache-2.0)
