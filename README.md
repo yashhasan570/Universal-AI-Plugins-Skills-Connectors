@@ -377,6 +377,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [LangWatch](https://github.com/langwatch/langwatch) - Open-source agent observability and evals for AI platform teams. (License: Apache-2.0)
 - [MLflow](https://github.com/mlflow/mlflow) - An open platform for tracking ML and LLM experiments. (License: Apache-2.0)
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Agent observability: session replays, metrics and cost tracking. (License: MIT)
+- [Kong](https://github.com/Kong/kong) - The API and AI gateway for routing and managing model traffic. (License: Apache-2.0)
 
 ## Contributing
 
