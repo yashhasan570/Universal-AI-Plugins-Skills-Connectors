@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 304 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 305 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -9,7 +9,7 @@ A curated list of 304 free and open-source AI agent plugins, skills, MCP servers
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (74)
 - [🧠 Memory & Context](#memory--context) (17)
 - [📚 RAG & Knowledge](#rag--knowledge) (20)
-- [🎙 Voice & Speech](#voice--speech) (9)
+- [🎙 Voice & Speech](#voice--speech) (10)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (25)
 - [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
@@ -308,6 +308,7 @@ A curated list of 304 free and open-source AI agent plugins, skills, MCP servers
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Whisper transcription 4x faster with CTranslate2. (License: MIT)
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - Open-source text-to-speech with built-in emotion exaggeration control. (License: MIT)
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Fast diffusion text-to-speech with voice cloning. (License: MIT)
+- [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - Voice-cloning text-to-speech from very little audio. (License: MIT)
 
 ## 🧰 Integration Platforms
 
