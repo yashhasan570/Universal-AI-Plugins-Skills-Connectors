@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 301 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 302 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -8,7 +8,7 @@ A curated list of 301 free and open-source AI agent plugins, skills, MCP servers
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (74)
 - [🧠 Memory & Context](#memory--context) (17)
-- [📚 RAG & Knowledge](#rag--knowledge) (19)
+- [📚 RAG & Knowledge](#rag--knowledge) (20)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (25)
@@ -293,6 +293,7 @@ A curated list of 301 free and open-source AI agent plugins, skills, MCP servers
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - An all-in-one AI app for chatting with your documents. (License: MIT)
 - [Khoj](https://github.com/khoj-ai/khoj) - A personal AI copilot that searches and answers over your notes. (License: AGPL-3.0)
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluate RAG pipelines with metrics on faithfulness and relevance. (License: Apache-2.0)
+- [LightRAG](https://github.com/HKUDS/LightRAG) - A simple and fast graph-based RAG framework. (License: MIT)
 
 ## 🎙 Voice & Speech
 
