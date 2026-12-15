@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 297 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 296 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -172,7 +172,6 @@ A curated list of 297 free and open-source AI agent plugins, skills, MCP servers
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) - Read and search Twitter, Reddit and more for agents. (License: MIT)
 - [Video Use](https://github.com/browser-use/video-use) - Agents that understand and operate on video. (License: MIT)
 - [Stagehand](https://github.com/browserbase/stagehand) - Browser automation SDK and hosted MCP for LLM agents. (License: MIT)
-- [Stagehand](https://github.com/browserbase/stagehand) - AI browser automation framework on Playwright. (License: MIT)
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Browser agents that automate workflows with computer vision and LLMs. (License: AGPL-3.0)
 
 ## 🤖 Agent Frameworks & Harnesses
