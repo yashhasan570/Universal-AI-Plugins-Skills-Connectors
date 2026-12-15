@@ -317,6 +317,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) - An AI-native data app framework: chat with your database. (License: MIT)
 - [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) - A toolkit for reproducing and developing RAG research. (License: MIT)
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI's Whisper ported to C/C++ for local speech-to-text. (License: MIT)
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free TTS for multilingual speech generation. (License: Apache-2.0)
 
 ## 🎙 Voice & Speech
 
