@@ -1,9 +1,9 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 309 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 310 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
-- [🧩 Agent Skills](#agent-skills) (60)
+- [🧩 Agent Skills](#agent-skills) (61)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (75)
@@ -12,7 +12,6 @@ A curated list of 309 free and open-source AI agent plugins, skills, MCP servers
 - [🎙 Voice & Speech](#voice--speech) (10)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (26)
-- [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
 
 ## 🧩 Agent Skills
 
@@ -77,6 +76,7 @@ A curated list of 309 free and open-source AI agent plugins, skills, MCP servers
 - [Awesome Claude Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - 100+ specialized Claude Code subagents by domain. (License: MIT)
 - [Fabric](https://github.com/danielmiessler/fabric) - A crowdsourced library of 200+ AI prompt patterns you run from the terminal. (License: MIT)
 
+- [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
 ## 🔌 MCP Servers
 
 - [MCP Go](https://github.com/mark3labs/mcp-go) - Go framework for building MCP servers. (License: MIT)
