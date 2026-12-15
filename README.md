@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 298 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 299 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (72)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (73)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (19)
 - [🎙 Voice & Speech](#voice--speech) (9)
@@ -249,6 +249,7 @@ A curated list of 298 free and open-source AI agent plugins, skills, MCP servers
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for building AI agents in .NET, Python and Java. (License: MIT)
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation that makes LLMs output valid JSON and schemas. (License: Apache-2.0)
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) - A self-hosted, multi-provider AI chat interface for teams. (License: MIT)
+- [AgentScope](https://github.com/modelscope/agentscope) - A multi-agent platform for building robust agent applications. (License: Apache-2.0)
 
 ## 🧠 Memory & Context
 
