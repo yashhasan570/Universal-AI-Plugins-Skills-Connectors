@@ -160,6 +160,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [MCP Remote](https://github.com/punkpeye/mcp-remote) - Connect local agents to remote MCP servers. (License: MIT)
 - [Paper Search MCP](https://github.com/openags/paper-search-mcp) - Search academic papers across sources. (License: MIT)
 - [Serena](https://github.com/oraios/serena) - A semantic code-retrieval and editing toolkit for coding agents over MCP. (License: GPL-3.0)
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated collection of Model Context Protocol servers. (License: MIT)
 
 ## 🌐 Browser & Web for Agents
 
