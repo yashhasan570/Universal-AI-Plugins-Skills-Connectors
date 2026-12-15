@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 310 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 311 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (61)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (75)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (76)
 - [🧠 Memory & Context](#memory--context) (17)
 - [📚 RAG & Knowledge](#rag--knowledge) (22)
 - [🎙 Voice & Speech](#voice--speech) (10)
@@ -254,6 +254,7 @@ A curated list of 310 free and open-source AI agent plugins, skills, MCP servers
 - [AgentScope](https://github.com/modelscope/agentscope) - A multi-agent platform for building robust agent applications. (License: Apache-2.0)
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - An autonomous research agent that writes cited reports. (License: Apache-2.0)
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - A local frontend for chatting and roleplaying with LLM characters. (License: AGPL-3.0)
+- [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - A desktop AI chat client for many model providers. (License: AGPL-3.0)
 
 ## 🧠 Memory & Context
 
