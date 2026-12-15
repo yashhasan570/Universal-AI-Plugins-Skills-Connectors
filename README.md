@@ -290,6 +290,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Supermemory](https://github.com/supermemoryai/supermemory) - A memory engine and API that gives agents infinite context. (License: MIT)
 - [PageIndex](https://github.com/VectifyAI/PageIndex) - Document index for vectorless, reasoning-based RAG. (License: MIT)
 - [Serviette](https://github.com/pathwaycom/serviette) - No-code RAG server that keeps answers in sync with your documents. (License: MIT)
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - OCR that turns PDFs and images into structured data for AI. (License: Apache-2.0)
 
 ## 📚 RAG & Knowledge
 
