@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 306 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 307 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -11,7 +11,7 @@ A curated list of 306 free and open-source AI agent plugins, skills, MCP servers
 - [📚 RAG & Knowledge](#rag--knowledge) (21)
 - [🎙 Voice & Speech](#voice--speech) (10)
 - [🧰 Integration Platforms](#integration-platforms) (5)
-- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (25)
+- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (26)
 - [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
 
 ## 🧩 Agent Skills
@@ -346,6 +346,7 @@ A curated list of 306 free and open-source AI agent plugins, skills, MCP servers
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native tracing, prompts and cost tracking for AI apps. (License: Apache-2.0)
 - [LangWatch](https://github.com/langwatch/langwatch) - Open-source agent observability and evals for AI platform teams. (License: Apache-2.0)
 - [MLflow](https://github.com/mlflow/mlflow) - An open platform for tracking ML and LLM experiments. (License: Apache-2.0)
+- [AgentOps](https://github.com/AgentOps-AI/agentops) - Agent observability: session replays, metrics and cost tracking. (License: MIT)
 
 ## Contributing
 
