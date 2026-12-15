@@ -288,6 +288,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first knowledge base the agent reads and writes as Markdown. (License: AGPL-3.0)
 - [Zep](https://github.com/getzep/zep) - A long-term memory service for AI assistants and agents. (License: Apache-2.0)
 - [Supermemory](https://github.com/supermemoryai/supermemory) - A memory engine and API that gives agents infinite context. (License: MIT)
+- [PageIndex](https://github.com/VectifyAI/PageIndex) - Document index for vectorless, reasoning-based RAG. (License: MIT)
 
 ## 📚 RAG & Knowledge
 
