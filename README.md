@@ -1,13 +1,13 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 312 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 313 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (61)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (77)
-- [🧠 Memory & Context](#memory--context) (17)
+- [🧠 Memory & Context](#memory--context) (18)
 - [📚 RAG & Knowledge](#rag--knowledge) (22)
 - [🎙 Voice & Speech](#voice--speech) (10)
 - [🧰 Integration Platforms](#integration-platforms) (5)
@@ -276,6 +276,7 @@ A curated list of 312 free and open-source AI agent plugins, skills, MCP servers
 - [Cognee](https://github.com/topoteretes/cognee) - Open-source AI memory platform giving agents persistent, searchable context. (License: Apache-2.0)
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first knowledge base the agent reads and writes as Markdown. (License: AGPL-3.0)
 - [Zep](https://github.com/getzep/zep) - A long-term memory service for AI assistants and agents. (License: Apache-2.0)
+- [Supermemory](https://github.com/supermemoryai/supermemory) - A memory engine and API that gives agents infinite context. (License: MIT)
 
 ## 📚 RAG & Knowledge
 
