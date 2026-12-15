@@ -1,12 +1,12 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 322 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 323 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (61)
 - [🔌 MCP Servers](#mcp-servers) (81)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (84)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (85)
 - [🧠 Memory & Context](#memory--context) (18)
 - [📚 RAG & Knowledge](#rag--knowledge) (22)
 - [🎙 Voice & Speech](#voice--speech) (12)
@@ -263,6 +263,7 @@ A curated list of 322 free and open-source AI agent plugins, skills, MCP servers
 - [Agent-S](https://github.com/simular-ai/Agent-S) - An open agent framework for computer-use automation. (License: Apache-2.0)
 - [UFO](https://github.com/microsoft/UFO) - A UI-focused agent that operates Windows apps for you. (License: MIT)
 - [Swarms](https://github.com/kyegomez/swarms) - An enterprise-grade multi-agent orchestration framework. (License: Apache-2.0)
+- [X-Agent](https://github.com/openbmb/xagent) - An open agent framework for complex task solving. (License: Apache-2.0)
 
 ## 🧠 Memory & Context
 
