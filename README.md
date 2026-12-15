@@ -1,6 +1,6 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 307 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 308 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
@@ -8,7 +8,7 @@ A curated list of 307 free and open-source AI agent plugins, skills, MCP servers
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (13)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (74)
 - [🧠 Memory & Context](#memory--context) (17)
-- [📚 RAG & Knowledge](#rag--knowledge) (21)
+- [📚 RAG & Knowledge](#rag--knowledge) (22)
 - [🎙 Voice & Speech](#voice--speech) (10)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (26)
@@ -297,6 +297,7 @@ A curated list of 307 free and open-source AI agent plugins, skills, MCP servers
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluate RAG pipelines with metrics on faithfulness and relevance. (License: Apache-2.0)
 - [LightRAG](https://github.com/HKUDS/LightRAG) - A simple and fast graph-based RAG framework. (License: MIT)
 - [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) - An AI-native data app framework: chat with your database. (License: MIT)
+- [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) - A toolkit for reproducing and developing RAG research. (License: MIT)
 
 ## 🎙 Voice & Speech
 
