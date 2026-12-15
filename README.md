@@ -1,17 +1,17 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 281 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 297 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
 - [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (81)
-- [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
-- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (63)
+- [🌐 Browser & Web for Agents](#browser--web-for-agents) (12)
+- [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (71)
 - [🧠 Memory & Context](#memory--context) (16)
-- [📚 RAG & Knowledge](#rag--knowledge) (12)
+- [📚 RAG & Knowledge](#rag--knowledge) (18)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
-- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (24)
+- [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (25)
 
 ## 🧩 Agent Skills
 
