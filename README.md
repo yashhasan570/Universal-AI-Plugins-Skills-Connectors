@@ -161,6 +161,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Paper Search MCP](https://github.com/openags/paper-search-mcp) - Search academic papers across sources. (License: MIT)
 - [Serena](https://github.com/oraios/serena) - A semantic code-retrieval and editing toolkit for coding agents over MCP. (License: GPL-3.0)
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated collection of Model Context Protocol servers. (License: MIT)
+- [WorldMonitor](https://github.com/koala73/worldmonitor) - Real-time global intelligence dashboard and MCP server. (License: AGPL-3.0)
 
 ## 🌐 Browser & Web for Agents
 
