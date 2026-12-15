@@ -176,6 +176,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Browser agents that automate workflows with computer vision and LLMs. (License: AGPL-3.0)
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - A headless browser automation library for JavaScript. (License: Apache-2.0)
 - [Scrapy](https://github.com/scrapy/scrapy) - A fast, extensible web crawling and scraping framework. (License: BSD-3-Clause)
+- [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive web scraping framework that survives page changes. (License: BSD-3-Clause)
 
 ## 🤖 Agent Frameworks & Harnesses
 
