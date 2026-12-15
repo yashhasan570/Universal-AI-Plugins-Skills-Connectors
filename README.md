@@ -318,6 +318,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) - A toolkit for reproducing and developing RAG research. (License: MIT)
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI's Whisper ported to C/C++ for local speech-to-text. (License: MIT)
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free TTS for multilingual speech generation. (License: Apache-2.0)
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Fully local, open-source ElevenLabs alternative. (License: AGPL-3.0)
 
 ## 🎙 Voice & Speech
 
