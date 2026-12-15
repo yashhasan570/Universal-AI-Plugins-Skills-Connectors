@@ -5,13 +5,14 @@ A curated list of 296 free and open-source AI agent plugins, skills, MCP servers
 
 - [🧩 Agent Skills](#agent-skills) (60)
 - [🔌 MCP Servers](#mcp-servers) (81)
-- [🌐 Browser & Web for Agents](#browser--web-for-agents) (12)
+- [🌐 Browser & Web for Agents](#browser--web-for-agents) (11)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (71)
 - [🧠 Memory & Context](#memory--context) (16)
 - [📚 RAG & Knowledge](#rag--knowledge) (18)
 - [🎙 Voice & Speech](#voice--speech) (9)
 - [🧰 Integration Platforms](#integration-platforms) (5)
 - [🚪 Gateways, Routing & Observability](#gateways-routing--observability) (25)
+- [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
 
 ## 🧩 Agent Skills
 
