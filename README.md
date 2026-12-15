@@ -342,6 +342,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Activepieces](https://github.com/activepieces/activepieces) - No-code automation, open Zapier alternative. (License: MIT)
 - [Huginn](https://github.com/huginn/huginn) - Classic event-driven agents that watch and act. (License: MIT)
 - [Integuru](https://github.com/Integuru-AI/Integuru) - AI that reverse-engineers platform APIs into integrations. (License: AGPL-3.0)
+- [New API](https://github.com/QuantumNous/new-api) - Self-hosted LLM gateway with OpenAI-compatible APIs. (License: AGPL-3.0)
 
 ## 🚪 Gateways, Routing & Observability
 
