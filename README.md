@@ -77,6 +77,7 @@ A curated list of 324 free and open-source AI agent plugins, skills, MCP servers
 - [Fabric](https://github.com/danielmiessler/fabric) - A crowdsourced library of 200+ AI prompt patterns you run from the terminal. (License: MIT)
 
 - [Label Studio](https://github.com/HumanSignal/label-studio) - An open-source data labeling platform for images, text, audio and video. (License: Apache-2.0)
+- [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Official, Anthropic-managed directory of quality Claude Code plugins. (License: Apache-2.0)
 ## 🔌 MCP Servers
 
 - [MCP Go](https://github.com/mark3labs/mcp-go) - Go framework for building MCP servers. (License: MIT)
