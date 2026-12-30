@@ -1,9 +1,9 @@
 # 🤖 Universal AI Plugins, Skills & Connectors
 
-A curated list of 342 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
+A curated list of 343 free and open-source AI agent plugins, skills, MCP servers and connectors: what to plug into your coding agent or assistant. Curated from 500+ candidates, with licenses and activity verified.
 ## Contents
 
-- [🧩 Agent Skills](#agent-skills) (65)
+- [🧩 Agent Skills](#agent-skills) (66)
 - [🔌 MCP Servers](#mcp-servers) (83)
 - [🌐 Browser & Web for Agents](#browser--web-for-agents) (15)
 - [🤖 Agent Frameworks & Harnesses](#agent-frameworks--harnesses) (88)
@@ -81,6 +81,7 @@ A curated list of 342 free and open-source AI agent plugins, skills, MCP servers
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - Community-contributed instructions, agents and skills for Copilot. (License: MIT)
 - [Gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA and guardrails. (License: MIT)
 - [Claude Code Best Practices](https://github.com/shanraisshan/claude-code-best-practice) - From vibe coding to agentic engineering: tested practices for Claude Code. (License: MIT)
+- [Leadsets Skills](https://github.com/leadsets/leadsets-skills) - Agent skills for B2B prospecting, account research, contact enrichment, and CRM cleanup. (License: MIT)
 ## 🔌 MCP Servers
 
 - [MCP Go](https://github.com/mark3labs/mcp-go) - Go framework for building MCP servers. (License: MIT)
